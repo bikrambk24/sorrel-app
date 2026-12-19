@@ -1,0 +1,17 @@
+:root { --paper:#F5F1E8; --raised:#FBF8F1; --ink:#1E1C19; --ink2:#645F55; --hair:#DCD5C6; --leaf:#3D5A3A; }
+@media (prefers-color-scheme: dark) {
+  :root { --paper:#1A1917; --raised:#23211E; --ink:#EDE8DD; --ink2:#A8A295; --hair:#34312C; --leaf:#9BBC8C; }
+}
+* { box-sizing: border-box; }
+body { margin:0; background:var(--paper); color:var(--ink);
+  font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif; }
+main { max-width: 40rem; margin: 0 auto; padding: 3.5rem 1.4rem 5rem; }
+.eyebrow { font-size: .75rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--ink2); margin: 0 0 .6rem; }
+h1, h2 { font-family: "New York", ui-serif, Georgia, serif; font-weight: 600; line-height: 1.2; }
+h1 { font-size: 2.3rem; margin: 0 0 .5rem; }
+h2 { font-size: 1.3rem; margin: 2.4rem 0 .5rem; padding-top: 1.6rem; border-top: 1px solid var(--hair); }
+p, li { color: var(--ink); } .quiet { color: var(--ink2); }
+ul { padding-left: 1.2rem; } li { margin: .3rem 0; }
+a { color: var(--leaf); text-underline-offset: .18em; }
+.card { background: var(--raised); border: 1px solid var(--hair); border-radius: 14px; padding: 1rem 1.2rem; margin: 1.2rem 0; }
+footer { margin-top: 3rem; font-size: .85rem; color: var(--ink2); }
